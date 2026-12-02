@@ -16,7 +16,3 @@ Here are some ideas to get you started:
 -->
 
 # Aleksa Stoiljkovic
-
-### 30/11/2026
-
-- Created the account.
